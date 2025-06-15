@@ -58,7 +58,15 @@ app.post("/api/registrar", async (req, res) => {
       allergies,
       specialNeeds,
     } = req.body;
-
+console.log( childName,
+      childAge,
+      parentName,
+      parentEmail,
+      parentPhone,
+      emergencyContact,
+      emergencyPhone,
+      allergies,
+      specialNeeds,)
     await registrarEnSheet([
       childName,
       childAge,
